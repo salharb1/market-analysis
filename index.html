@@ -163,15 +163,15 @@
 
         <!-- Market Summary -->
         <div class="market-summary">
-            <div class="metric-card"><div class="metric-label" data-en="S&P 500" data-ar="مؤشر S&P 500">S&P 500</div><div class="metric-value">7,308</div><div class="metric-change positive">▲ +1.54%</div></div>
-            <div class="metric-card"><div class="metric-label" data-en="Nasdaq" data-ar="ناسداك">Nasdaq</div><div class="metric-value">24,782</div><div class="metric-change positive">▲ +1.48%</div></div>
-            <div class="metric-card"><div class="metric-label" data-en="Dow Jones" data-ar="داو جونز">Dow Jones</div><div class="metric-value">49,816</div><div class="metric-change positive">▲ +1.72%</div></div>
-            <div class="metric-card"><div class="metric-label" data-en="VIX" data-ar="VIX">VIX</div><div class="metric-value">17.99</div><div class="metric-change negative">▼ -11.73%</div></div>
+            <div class="metric-card"><div class="metric-label" data-en="S&P 500" data-ar="مؤشر S&P 500">S&P 500</div><div class="metric-value">7,343</div><div class="metric-change positive">▲ +0.57%</div></div>
+            <div class="metric-card"><div class="metric-label" data-en="Nasdaq" data-ar="ناسداك">Nasdaq</div><div class="metric-value">24,982</div><div class="metric-change positive">▲ +0.38%</div></div>
+            <div class="metric-card"><div class="metric-label" data-en="Dow Jones" data-ar="داو جونز">Dow Jones</div><div class="metric-value">49,796</div><div class="metric-change positive">▲ +0.45%</div></div>
+            <div class="metric-card"><div class="metric-label" data-en="VIX" data-ar="VIX">VIX</div><div class="metric-value">16.88</div><div class="metric-change negative">▼ -2.93%</div></div>
             <div class="metric-card"><div class="metric-label" data-en="Fed Funds Rate" data-ar="سعر الفيد">Fed Funds Rate</div><div class="metric-value">3.5-3.75%</div><div class="metric-change neutral">Held 9-3, 3 dissents for hike</div></div>
             <div class="metric-card"><div class="metric-label" data-en="Inflation (CPI)" data-ar="التضخم">Inflation (CPI)</div><div class="metric-value">3.5%</div><div class="metric-change positive">↓ June, cooled from May's 4.2%</div></div>
             <div class="metric-card"><div class="metric-label" data-en="Unemployment" data-ar="البطالة">Unemployment</div><div class="metric-value">4.2%</div><div class="metric-change positive">↓ Ticked Down</div></div>
-            <div class="metric-card"><div class="metric-label" data-en="Oil (Brent)" data-ar="النفط">Oil (Brent)</div><div class="metric-value">$87.83</div><div class="metric-change negative">▼ -2.04%</div></div>
-            <div class="metric-card"><div class="metric-label" data-en="Gold" data-ar="الذهب">Gold</div><div class="metric-value">$3,664</div><div class="metric-change negative">▼ -1.90%</div></div>
+            <div class="metric-card"><div class="metric-label" data-en="Oil (Brent)" data-ar="النفط">Oil (Brent)</div><div class="metric-value">$88.58</div><div class="metric-change negative">▼ -1.60%</div></div>
+            <div class="metric-card"><div class="metric-label" data-en="Gold" data-ar="الذهب">Gold</div><div class="metric-value">$3,630</div><div class="metric-change negative">▼ -1.31%</div></div>
         </div>
 
         <!-- What Changed -->
@@ -451,9 +451,8 @@
         // ==== DAILY-UPDATE DATA BLOCK ====
         // The scheduled task must update DATA_AS_OF to the actual update time,
         // and APPEND one row to METRIC_HISTORY per update (keep the ~30 most recent).
-        const DATA_AS_OF = new Date('2026-12-18T19:56:12+03:00');
+        const DATA_AS_OF = new Date('2026-12-21T23:27:27+03:00');
         const METRIC_HISTORY = [
-            { date: '2026-11-03', sp500: 7588, vix: 20.49, brent: 103.58, gold: 3940, risk: 10 },
             { date: '2026-11-04', sp500: 7701, vix: 16.96, brent: 95.22, gold: 4072, risk: 9 },
             { date: '2026-11-05', sp500: 7382, vix: 26.60, brent: 97.90, gold: 4110, risk: 10 },
             { date: '2026-11-06', sp500: 7397, vix: 25.27, brent: 97.23, gold: 4073, risk: 10 },
@@ -482,7 +481,8 @@
             { date: '2026-12-15', sp500: 6985, vix: 23.58, brent: 82.98, gold: 3724, risk: 10 },
             { date: '2026-12-16', sp500: 6985, vix: 23.41, brent: 85.00, gold: 3665, risk: 10 },
             { date: '2026-12-17', sp500: 7157, vix: 20.82, brent: 87.48, gold: 3706, risk: 10 },
-            { date: '2026-12-18', sp500: 7308, vix: 17.99, brent: 87.83, gold: 3664, risk: 10 }
+            { date: '2026-12-18', sp500: 7308, vix: 17.99, brent: 87.83, gold: 3664, risk: 10 },
+            { date: '2026-12-21', sp500: 7343, vix: 16.88, brent: 88.58, gold: 3630, risk: 10 }
         ];
         // CALL_LOG: append a new row whenever the recommendation meaningfully changes.
         // NEVER edit or delete old rows — the scorecard's value is that history can't be rewritten.
